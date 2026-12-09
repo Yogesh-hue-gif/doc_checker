@@ -1,0 +1,1 @@
+Test the the reading 320,32,32  and 45C.

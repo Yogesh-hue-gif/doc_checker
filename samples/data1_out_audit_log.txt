@@ -1,0 +1,7 @@
+Source File (Untouched): samples\data1.csv
+Saved Copy: samples\data1_out.csv
+Timestamp: 2026-12-08T21:49:58
+Total Issues: 2
+--------------------------------------------------
+E001 | Row 2, Col 2 | probable_value | Decision=confirmed | Original='320' -> Final='32'
+E002 | Row 2, Col 3 | formatting | Decision=confirmed | Original='  ' -> Final=' '

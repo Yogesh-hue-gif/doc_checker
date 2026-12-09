@@ -1,0 +1,7 @@
+Source File (Untouched): samples\brief1.pdf
+Saved Copy: samples\brief1_out.pdf
+Timestamp: 2026-12-08T21:49:59
+Total Issues: 2
+--------------------------------------------------
+E001 | Page 1 | grammar | Decision=confirmed | Original='the the' -> Final='the'
+E002 | Page 1 | probable_value | Decision=confirmed | Original='320' -> Final='32'
