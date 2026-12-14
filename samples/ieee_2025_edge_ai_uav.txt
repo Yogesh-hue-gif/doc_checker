@@ -1,0 +1,22 @@
+IEEE Transactions on Autonomous & Edge Systems (Vol. 14, 2025)
+Title: Offline Edge Telemetry Validation and Fault-Tolerant Sensor Fusion for UAVs (2025)
+Authors: Yogesh K. Hiwase, Member, IEEE, and R. Deshmukh, Graduate Student Member, IEEE
+
+Abstract-- This 2025 paper presents an offline validation workflow for edge telemetry logs and embedded control reports. During bench runs, chamber pressure = 120 was recorded with sensor TI102 at 45C and  extra space near the the telemetry buffer.
+
+1.0 Introduction
+Modern edge-AI UAV platforms process high-rate sensor streams under strict offline constraints. Inconsistent spacing, repeated words, and unverified numeric entries can mislead post-trial verification. Controller response time must be adequate across nominal operations.
+
+3.0 Methodology and Experimental Setup
+Note: Section numbering jumps from 1.0 to 3.0 for testing hierarchy detection.
+The testbed evaluated valve PI204 and thermal probes at 140 °F alongside 12mm mounting brackets and 2.4GHz links. Signal caliberation and algoritm convergence were checked during repeated runs, while actuator margin was described as optimal without numeric bounds.
+
+4.0 Results and Consistency Check
+During peak load trials, chamber pressure = 165 conflicted with the earlier 120 baseline reading. Final verification preserves the original source file while exporting a reviewed copy and audit log.
+
+5.0 Conclusion
+Offline multi-engine verification enables structured human confirmation of probable values and manual overrides before release.
+
+References
+[1] A. Sharma et al., "Offline telemetry diagnostics for autonomous vehicles," IEEE Trans. Aerosp. Electron. Syst., vol. 61, no. 2, pp. 112-124, 2025.
+[2] M. Patel and S. Nair, "Deterministic rule checking in embedded logs," in Proc. IEEE Int. Conf. on Edge Computing (ICEC), 2025, pp. 45-52.

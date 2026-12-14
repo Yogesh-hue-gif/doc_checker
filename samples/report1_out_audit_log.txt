@@ -1,0 +1,7 @@
+Source File (Untouched): samples\report1.docx
+Saved Copy: samples\report1_out.docx
+Timestamp: 2026-12-08T21:49:58
+Total Issues: 2
+--------------------------------------------------
+E001 | Para 1 | grammar | Decision=confirmed | Original='the the' -> Final='the'
+E002 | Para 1 | formatting | Decision=confirmed | Original='10mm' -> Final='10 mm'

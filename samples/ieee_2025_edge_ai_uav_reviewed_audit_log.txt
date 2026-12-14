@@ -1,0 +1,19 @@
+Source File (Untouched): D:\Downloads\drdo_doc_checker\samples\ieee_2025_edge_ai_uav.docx
+Saved Copy: D:\Downloads\drdo_doc_checker\samples\ieee_2025_edge_ai_uav_reviewed.docx
+Timestamp: 2026-12-08T23:05:23
+Total Issues: 14
+--------------------------------------------------
+E001 | Story/Para 7 | hierarchy | Decision=confirmed | Original='3.0' -> Final='2.0'
+E002 | Story/Para 4 | grammar_vocab | Decision=confirmed | Original='the the' -> Final='the'
+E003 | Story/Para 4 | grammar_vocab | Decision=confirmed | Original='  ' -> Final=' '
+E004 | Story/Para 9 | grammar_vocab | Decision=confirmed | Original='caliberation' -> Final='calibration'
+E005 | Story/Para 9 | grammar_vocab | Decision=confirmed | Original='algoritm' -> Final='algorithm'
+E006 | Story/Para 9 | unit_param | Decision=confirmed | Original='12mm' -> Final='12 mm'
+E007 | Story/Para 9 | unit_param | Decision=confirmed | Original='2.4GHz' -> Final='2.4 GHz'
+E008 | Story/Para 9 | unit_param | Decision=confirmed | Original='140 °F' -> Final='60.0 °C'
+E009 | Story/Para 6 | ambiguity | Decision=pending | Original='adequate' -> Final='adequate'
+E010 | Story/Para 9 | ambiguity | Decision=pending | Original='optimal' -> Final='optimal'
+E011 | Story/Para 11 | consistency | Decision=pending | Original='165' -> Final='165'
+E012 | Story/Para 4 | standards | Decision=confirmed | Original='Abstract--' -> Final='Abstract—'
+E013 | Story/Para 4 | standards | Decision=pending | Original='TI102' -> Final='TI102'
+E014 | Story/Para 9 | standards | Decision=pending | Original='PI204' -> Final='PI204'

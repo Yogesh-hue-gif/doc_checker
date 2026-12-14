@@ -1,0 +1,9 @@
+Source File (Untouched): samples\cfg1.json
+Saved Copy: samples\cfg1_out.json
+Timestamp: 2026-12-08T21:49:58
+Total Issues: 4
+--------------------------------------------------
+E001 | title | formatting | Decision=confirmed | Original='  ' -> Final=' '
+E002 | title | formatting | Decision=pending | Original='Lab  Log' -> Final='Lab  Log'
+E003 | note | probable_value | Decision=pending | Original='TBD' -> Final='TBD'
+E004 | note | formatting | Decision=pending | Original='TBD' -> Final='TBD'

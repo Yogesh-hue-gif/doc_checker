@@ -1,0 +1,22 @@
+Source File (Untouched): D:\Downloads\drdo_doc_checker\samples\ieee_sample_paper.docx
+Saved Copy: D:\Downloads\drdo_doc_checker\samples\ieee_sample_paper_reviewed.docx
+Timestamp: 2026-12-08T22:13:26
+Total Issues: 17
+--------------------------------------------------
+E001 | Para 3 | grammar | Decision=confirmed | Original='the the' -> Final='the'
+E002 | Para 3 | grammar | Decision=confirmed | Original='..' -> Final='.'
+E003 | Para 3 | formatting | Decision=confirmed | Original='  ' -> Final=' '
+E004 | Para 3 | probable_value | Decision=confirmed | Original='320' -> Final='32'
+E005 | Para 5 | probable_value | Decision=confirmed | Original='caliberation' -> Final='calibration'
+E006 | Para 5 | probable_value | Decision=pending | Original='TBD' -> Final='TBD'
+E007 | Para 7 | grammar | Decision=confirmed | Original='telemetry' -> Final='Telemetry'
+E008 | Para 7 | formatting | Decision=confirmed | Original='10mm' -> Final='10 mm'
+E009 | Para 7 | formatting | Decision=confirmed | Original='120MPa' -> Final='120 MPa'
+E010 | Para 7 | formatting | Decision=confirmed | Original='2.4GHz' -> Final='2.4 GHz'
+E011 | Para 7 | formatting | Decision=pending | Original='50Hz' -> Final='50Hz'
+E012 | Para 7 | formatting | Decision=confirmed | Original='l(' -> Final='l ('
+E013 | Para 9 | probable_value | Decision=confirmed | Original='acuracy' -> Final='accuracy'
+E014 | Para 9 | probable_value | Decision=confirmed | Original='algoritm' -> Final='algorithm'
+E015 | Para 9 | probable_value | Decision=confirmed | Original='celcius' -> Final='Celsius'
+E016 | Para 9 | probable_value | Decision=pending | Original='TBD' -> Final='TBD'
+E017 | Para 9 | probable_value | Decision=pending | Original='320' -> Final='320'

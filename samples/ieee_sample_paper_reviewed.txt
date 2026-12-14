@@ -1,0 +1,11 @@
+Title: Thermal and Telemetry Integrity in High-Speed Autonomous UAVs
+Authors: Yogesh Hiwase, Ananya Kulkarni — Department of Computer Engineering, Pune, India
+Abstract—This paper presents an offline validation pipeline for telemetry and technical reports in autonomous systems. During field trials, chamber readings recorded 32, 32, 32, 32 and the payload controller ran at 45C under load.
+I. INTRODUCTION
+Autonomous platforms rely on accurate sensor logs and technical specifications. Inconsistent spacing, repeated words, and unverified numeric entries can mislead post-test analysis. A placeholder value 43 remains in Section III for final calibration.
+II. EXPERIMENTAL SETUP
+Sensors were benchmarked across multiple runs using baseline reference values of 32 and 32. Attached unit notations such as 10 mm wall thickness and 120 MPa pressure rating were logged alongside standard telemetry frames.
+III. RESULTS AND DISCUSSION
+Initial trial logs showed an anomalous spike of 32 compared with nearby 32 readings, requiring operator verification before accepting the suggested correction. Final flight readiness status is 56.
+IV. CONCLUSION
+The offline review workflow preserves source files while supporting side-by-side inspection, probable value confirmation, manual overrides, and auditable copy export.

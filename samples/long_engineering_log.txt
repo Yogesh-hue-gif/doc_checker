@@ -1,0 +1,80 @@
+1.0 Overview
+Abstract-- Long engineering log for thermal, pressure, and control tag verification.
+Introduction: Baseline pressure = 100 and operating margin must be reasonable.
+Line 1: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 2: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 3: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 4: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 5: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 6: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 7: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 8: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 9: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 10: pressure = 160, tag TI105, 120 °F, and algoritm check..  spaced.
+Line 11: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 12: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 13: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 14: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 15: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 16: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 17: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 18: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 19: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 20: pressure = 160, tag TI105, 120 °F, and algoritm check..  spaced.
+Line 21: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 22: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 23: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 24: sensor reading 25mm at 40C, approx nominal, the the check.
+4.0 Skipped Hierarchy Section
+Line 26: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 27: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 28: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 29: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 30: pressure = 160, tag TI105, 120 °F, and algoritm check..  spaced.
+Line 31: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 32: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 33: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 34: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 35: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 36: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 37: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 38: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 39: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 40: pressure = 160, tag TI105, 120 °F, and algoritm check..  spaced.
+Line 41: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 42: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 43: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 44: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 45: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 46: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 47: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 48: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 49: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 50: pressure = 160, tag TI105, 120 °F, and algoritm check..  spaced.
+Line 51: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 52: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 53: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 54: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 55: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 56: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 57: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 58: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 59: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 60: pressure = 160, tag TI105, 120 °F, and algoritm check..  spaced.
+Line 61: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 62: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 63: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 64: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 65: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 66: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 67: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 68: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 69: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 70: pressure = 160, tag TI105, 120 °F, and algoritm check..  spaced.
+Line 71: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 72: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 73: sensor reading 25mm at 40C, approx nominal, the the check.
+Line 74: sensor reading 25mm at 40C, approx nominal, the the check.
+Methodology: Standard test run completed.
+Results: Summary logged.
+Conclusion: Ready for review.

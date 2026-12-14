@@ -1,0 +1,7 @@
+1.0 Story Part 1 — Field Dispatch
+Aarav read the telemetry sheet by lantern light.
+Chamber pressure = 120, sensor 45C, and the the relay click echoed twice.
+
+3.0 Story Part 2 — Column & Row Verification
+Moving to the next story block, chamber pressure = 155 was noted alongside 140 °F,
+valve HV301, and an optimal routing note that needed manual check.
