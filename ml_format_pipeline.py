@@ -1,5 +1,6 @@
 ﻿from __future__ import annotations
 
+import json
 import pickle
 from pathlib import Path
 from typing import Any
@@ -36,10 +37,10 @@ def _snapshot_to_feature_row(snap: dict[str, Any]) -> dict[str, float]:
 
 def _snapshot_to_corpus_text(snap: dict[str, Any]) -> str:
     parts = [
-        snap.get("extension", ""),
-        " ".join(snap.get("headings", [])),
-        " ".join(snap.get("columns", [])),
-        " ".join(snap.get("json_keys", [])),
+        str(snap.get("extension", "")),
+        " ".join(str(x) for x in snap.get("headings", [])),
+        " ".join(str(x) for x in snap.get("columns", [])),
+        " ".join(str(x) for x in snap.get("json_keys", [])),
     ]
     return " ".join(p for p in parts if p).strip() or "empty_doc"
 
@@ -81,15 +82,56 @@ def train_ml_format_model(format_name: str, sample_paths: list[Path], model_dir:
     return artifact_path
 
 
-def score_document_with_ml(doc_path: Path, artifact_path: Path) -> dict[str, Any]:
+def _fallback_heuristic_score(snap: dict[str, Any], format_name: str, reason: str) -> dict[str, Any]:
+    feats = _snapshot_to_feature_row(snap)
+    findings: list[dict[str, Any]] = []
+    if feats["trailing_ws_ratio"] > 0.15:
+        findings.append(
+            {
+                "code": "ml_fallback_trailing_ws",
+                "severity": "warning",
+                "auto_fixable": True,
+                "message": f"High trailing whitespace ratio ({feats['trailing_ws_ratio']:.2f}) detected.",
+                "suggested_fix": "Trim trailing whitespace on lines.",
+            }
+        )
+    if feats["repeated_space_ratio"] > 0.03:
+        findings.append(
+            {
+                "code": "ml_fallback_repeated_spaces",
+                "severity": "warning",
+                "auto_fixable": True,
+                "message": f"High repeated space ratio ({feats['repeated_space_ratio']:.3f}) detected.",
+                "suggested_fix": "Collapse repeated spaces where unintentional.",
+            }
+        )
+    return {
+        "format_name": format_name,
+        "ml_used": False,
+        "fallback_mode": "rule_heuristic",
+        "fallback_reason": reason,
+        "max_cosine_similarity": None,
+        "mean_cosine_similarity": None,
+        "is_outlier": len(findings) > 0,
+        "anomaly_score": None,
+        "findings": findings,
+    }
+
+
+def score_document_with_ml(doc_path: Path, artifact_path: Path | None = None) -> dict[str, Any]:
+    snap = extract_document_snapshot(doc_path)
+    format_hint = artifact_path.stem.replace("_ml_model", "") if artifact_path else "default"
+
     if not is_ml_available():
-        raise RuntimeError("scikit-learn is not installed in .venv; add offline wheels first.")
+        return _fallback_heuristic_score(snap, format_hint, "scikit-learn not installed in active environment.")
+    if artifact_path is None or not artifact_path.exists():
+        return _fallback_heuristic_score(snap, format_hint, "Trained ML model artifact not found.")
+
     from sklearn.metrics.pairwise import cosine_similarity
 
     with artifact_path.open("rb") as f:
         bundle = pickle.load(f)
 
-    snap = extract_document_snapshot(doc_path)
     doc_text = _snapshot_to_corpus_text(snap)
     feat_df = pd.DataFrame([_snapshot_to_feature_row(snap)])[bundle["feature_columns"]]
 
@@ -125,6 +167,9 @@ def score_document_with_ml(doc_path: Path, artifact_path: Path) -> dict[str, Any
 
     return {
         "format_name": bundle["format_name"],
+        "ml_used": True,
+        "fallback_mode": None,
+        "fallback_reason": None,
         "max_cosine_similarity": round(max_sim, 4),
         "mean_cosine_similarity": round(mean_sim, 4),
         "is_outlier": iso_pred == -1,

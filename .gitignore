@@ -1,6 +1,12 @@
-__pycache__/
+﻿__pycache__/
 *.py[cod]
+*.bak
+.pytest_cache/
 .venv/
 venv/
-*.bak
 offline_wheels/
+app_logs.db
+app_logs.db-journal
+app_logs.db-wal
+app_logs.db-shm
+.env
